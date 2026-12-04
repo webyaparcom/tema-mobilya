@@ -1761,7 +1761,7 @@
       "name": "Değer Sekme — dikey sekmeler ve geniş panel",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1905,7 +1905,7 @@
       "name": "Zaman Yılan — kıvrılarak ilerleyen yol",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2023,7 +2023,7 @@
       "name": "Ekip Lider Vitrini — öne çıkan lider + kompakt ekip",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2134,7 +2134,7 @@
       "name": "Yorum Kişi Sekmeleri — yanda kişi listesi, büyük yorum paneli",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2907,7 +2907,7 @@
       "local": "body",
       "desing": {
         "img": "dekor-urun-masa.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Masif Mobilya",
@@ -3157,7 +3157,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Ölçü ve yerleşim için keşif tarihi isteyin; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Ask for a survey date for measuring and layout; we reply within two business days. No data is stored on this demo site.",
+          "ar": "اطلب موعد معاينة للقياس والتوزيع؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420200110",
